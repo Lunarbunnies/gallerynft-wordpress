@@ -1,0 +1,100 @@
+.gallerynft {
+  margin: 1.5rem 0;
+}
+
+.gallerynft-media {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: #f6f6f6;
+  border: 0;
+  display: block;
+  overflow: hidden;
+}
+
+iframe.gallerynft-media,
+video.gallerynft-media {
+  height: auto;
+  min-height: 0;
+}
+
+iframe.gallerynft-media {
+  height: auto;
+  aspect-ratio: 1 / 1;
+  transform-origin: top left;
+}
+
+.gallerynft-card {
+  overflow: hidden;
+  min-width: 0;
+}
+
+.gallerynft-card .card-body {
+  min-width: 0;
+}
+
+.gallerynft-media-empty {
+  display: grid;
+  place-items: center;
+  color: #666;
+}
+
+.gallerynft-plain .gallerynft-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--gallerynft-columns, 3), minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.gallerynft-plain .gallerynft-card {
+  border: 1px solid currentColor;
+  padding: 0.75rem;
+}
+
+.gallerynft-plain .gallerynft-card h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.gallerynft-muted {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.gallerynft-market-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.gallerynft-market-link {
+  display: inline-block;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.gallerynft-interactive-link {
+  display: block;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.85rem;
+  text-align: center;
+  text-decoration: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.gallerynft-error {
+  border-left: 4px solid #b00020;
+  padding: 0.75rem 1rem;
+  background: #fff5f5;
+}
+
+@media (max-width: 700px) {
+  .gallerynft-plain .gallerynft-grid {
+    grid-template-columns: 1fr;
+  }
+}

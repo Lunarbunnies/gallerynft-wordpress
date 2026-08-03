@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.zip
+vendor/
+node_modules/
+.env
+.env.*
+!.env.example
